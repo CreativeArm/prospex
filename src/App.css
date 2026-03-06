@@ -1,0 +1,26 @@
+/* Update the import to include Inter */
+@import url("https://fonts.googleapis.com/css2?family=Abariya&family=Edu+NSW+ACT+Foundation:wght@400..700&family=Inter:wght@300;400;500;600;700&family=Metamorphous&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-metamorphous: "Metamorphous", serif;
+  --font-edu: "Edu NSW ACT Foundation", cursive;
+  --font-abariya: "Abariya", serif;
+  
+  /* Add Inter here */
+  --font-inter: "Inter", sans-serif;
+}
+
+@layer utilities {
+  .bg-hero-gradient {
+   
+   
+    background: radial-gradient(
+      circle at top left,
+      
+      #b8ccff43,
+      #cafff561,
+      #8dadff65
+    );
+  }
+}
