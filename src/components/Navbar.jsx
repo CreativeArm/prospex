@@ -24,7 +24,7 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto sticky top-0 z-50">
         <div className="bg-white rounded-full shadow-sm px-5 py-3 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex-shrink-0">
+          <Link to="/" className="shrink-0">
             <div className="w-8 h-8 bg-gray-900 rounded-lg flex items-center justify-center">
               <img src="/icon.png" alt="icon" />
             </div>

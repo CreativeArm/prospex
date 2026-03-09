@@ -8,6 +8,7 @@ import img5 from "../assets/services/img5.png";
 import img6 from "../assets/services/img6.png";
 import img7 from "../assets/services/img7.png";
 import img8 from "../assets/services/img8.png";
+import { Link } from "react-router-dom";
 
 const services = [
   {
@@ -15,13 +16,13 @@ const services = [
     description:
       "We create strong, memorable brand identities that communicate value and trust.",
     features: [
-      "Logo design",
+      "Logo & Flyer design",
       "Brand guidelines",
       "Color systems and typography",
       "Brand voice and messaging",
       "Visual consistency across platforms",
     ],
-    image: img1, // Replace with your image
+    image: img1,
     reverse: false,
   },
   {
@@ -34,7 +35,7 @@ const services = [
       "Email marketing",
       "Analytics and performance tracking",
     ],
-    image: img2, // Replace with your image
+    image: img2,
     reverse: true,
   },
   {
@@ -48,7 +49,7 @@ const services = [
       "Web applications",
       "Performance and security optimization",
     ],
-    image: img3, // Replace with your image
+    image: img3,
     reverse: false,
   },
   {
@@ -62,11 +63,11 @@ const services = [
       "API integrations",
       "Maintenance and updates",
     ],
-    image: img4, // Replace with your image
+    image: img4,
     reverse: true,
   },
   {
-    title: "SEO Optimizationy",
+    title: "SEO Optimization",
     description:
       "We optimize your online presence to rank higher and attract organic traffic.",
     features: [
@@ -76,11 +77,11 @@ const services = [
       "Content optimization",
       "Local and global SEO strategies",
     ],
-    image: img5, // Replace with your image
+    image: img5,
     reverse: false,
   },
   {
-    title: "Content Creationy",
+    title: "Content Creation",
     description: "We create content that informs, engages, and converts.",
     features: [
       "Website copywriting",
@@ -89,7 +90,7 @@ const services = [
       "Marketing visuals",
       "Video and multimedia content",
     ],
-    image: img6, // Replace with your image
+    image: img6,
     reverse: true,
   },
   {
@@ -103,7 +104,7 @@ const services = [
       "Compliance and submission supportg",
       "Review and editing",
     ],
-    image: img7, // Replace with your image
+    image: img7,
     reverse: false,
   },
 ];
@@ -215,14 +216,16 @@ export default function ServiceList() {
                     </motion.li>
                   ))}
                 </ul>
-
-                <button className="flex items-center gap-3 bg-[#06644E] text-white px-8 py-3 rounded-full font-medium hover:bg-[#055340] transition-all group shadow-lg">
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-3 bg-[#06644E] text-white px-8 py-3 rounded-full font-medium hover:bg-[#055340] transition-all group shadow-lg shadow-emerald-900/10"
+                >
                   Get started today
                   <ArrowRight
                     size={18}
                     className="group-hover:translate-x-1 transition-transform"
                   />
-                </button>
+                </Link>
               </motion.div>
             </div>
           ))}

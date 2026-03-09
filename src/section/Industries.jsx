@@ -37,7 +37,7 @@ export default function Industries() {
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         {/* Header */}
         <div className="text-center mb-16 space-y-4">
-          <h2 className="font-edu text-4xl lg:text-5xl">Industries We Serve</h2>
+          <h2 className="font-edu text-xl lg:text-xl">Industries We Serve</h2>
           <div className="w-full h-px bg-white/10 max-w-4xl mx-auto" />
         </div>
         {/* Industries Grid */}
@@ -52,7 +52,7 @@ export default function Industries() {
               className="group flex gap-6"
             >
               {/* Icon Container */}
-              <div className="flex-shrink-0 w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#06644E] transition-colors duration-300">
+              <div className="shrink-0 w-12 h-12 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#06644E] transition-colors duration-300">
                 <ArrowRight className="w-5 h-5 text-white/70 group-hover:text-white" />
               </div>
 

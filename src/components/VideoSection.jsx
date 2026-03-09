@@ -26,7 +26,7 @@ export default function VideoSection() {
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="relative aspect-video w-full overflow-hidden bg-gray-200 mb-24 h-[400px] sm:h-[700px]"
+          className="relative aspect-video w-full overflow-hidden bg-gray-200 mb-24 h-100 sm:h-175"
         >
           <video
             ref={videoRef}
@@ -52,14 +52,14 @@ export default function VideoSection() {
                 className="space-y-8 order-2 lg:order-1"
               >
                 <div className="space-y-2">
-                  <span className="text-4xl text-[#06644E] block italic font-edu">
+                  <span className="text-2xl text-[#06644E] block italic font-edu">
                     Who we are
                   </span>
                 </div>
 
                 <div className="space-y-6 text-gray-700 text-lg leading-relaxed">
                   <p>
-                    <span className="font-metamorphous font-bold text-gray-900">
+                    <span className=" font-bold text-gray-900">
                       Prospex Digitas
                     </span>{" "}
                     is a multi digital solutions company focused on helping
@@ -88,11 +88,11 @@ export default function VideoSection() {
                 <div className="absolute -top-6 -left-6 w-32 h-32 bg-emerald-50 rounded-full blur-3xl -z-10" />
 
                 {/* Image Container with reduced height */}
-                <div className="rounded-[20px] overflow-hidden shadow-xl w-full max-w-md lg:max-h-[500px]">
+                <div className="rounded-[20px] overflow-hidden shadow-xl w-full max-w-md lg:max-h-125">
                   <img
                     src={newImage}
                     alt="Digital Solutions"
-                    className="w-full h-full object-cover aspect-[4/5] lg:aspect-auto"
+                    className="w-full h-full object-cover aspect-4/5 lg:aspect-auto"
                   />
                 </div>
               </motion.div>

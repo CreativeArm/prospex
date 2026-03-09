@@ -37,7 +37,7 @@ export default function FAQ() {
     <section className="w-full py-24 bg-white">
       <div className="max-w-4xl mx-auto px-6">
         {/* Section Title */}
-        <h2 className="font-edu text-4xl lg:text-5xl text-center text-[#1B2845] mb-16">
+        <h2 className="font-edu text-xl lg:text-2xl text-center text-[#1B2845] mb-16">
           Frequently Asked Questions
         </h2>
 

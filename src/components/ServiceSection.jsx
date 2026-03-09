@@ -41,7 +41,7 @@ export default function ServicesSection() {
       <div className="max-w-6xl mx-auto px-6">
         {/* Header Section */}
         <div className="text-center mb-20 space-y-4">
-          <span className="font-edu text-xl text-[#06644E]">What We Do</span>
+          <span className="font-edu text-2xl text-[#06644E]">What We Do</span>
           <h2 className="text-4xl lg:text-5xl font-inter text-[#06644E] leading-tight">
             Empowering Growth <br />
             and Success

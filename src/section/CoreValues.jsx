@@ -59,7 +59,7 @@ export function CoreValues() {
   return (
     <section className="w-full py-24 bg-white font-inter">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <h2 className="text-center font-edu text-4xl md:text-5xl text-gray-800 mb-20 font-medium">
+        <h2 className="text-center font-edu text-xl md:text-2xl text-gray-800 mb-20 font-medium">
           Our Core Values
         </h2>
 

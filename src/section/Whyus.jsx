@@ -31,7 +31,7 @@ export default function WhyChooseUs() {
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         {/* Section Header */}
         <div className="text-center mb-16">
-          <span className="font-edu text-lg text-[#06644E] block mb-2">
+          <span className="font-edu text-lg sm:text-2xl text-[#06644E] block mb-2">
             Why Choose Prospex Digitas
           </span>
         </div>

@@ -30,7 +30,7 @@ export default function Hero() {
           className="space-y-6"
         >
           <h1
-            className="text-5xl lg:text-8xl font-semibold leading-tight text-gray-800 font-metamorphous  bg-linear-to-r from-[#06644E] via-[#2D3A5F] to-[#06644E] 
+            className="text-5xl lg:text-8xl font-semibold leading-tight font-metamorphous  bg-linear-to-r from-[#06644E] via-[#2D3A5F] to-[#06644E] 
                bg-clip-text text-transparent"
           >
             PROSPEX <br /> DIGITAS
