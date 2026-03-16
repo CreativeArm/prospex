@@ -1,7 +1,5 @@
 import { motion } from "framer-motion";
 import { ArrowRight, Import } from "lucide-react";
-import { CalendarModal } from "./CalendarModal";
-import { useState } from "react";
 
 const industries = [
   {
@@ -31,7 +29,12 @@ const industries = [
 ];
 
 export default function Industries() {
-  const [isCalendarOpen, setIsCalendarOpen] = useState(false);
+  const bookingUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
+  const handleRedirect = () => {
+    // opens in a new tab so they don't lose your website
+    window.open(bookingUrl, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <section className="w-full py-24 bg-[#1B2845] text-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
@@ -75,17 +78,13 @@ export default function Industries() {
           className="flex justify-center"
         >
           <button
-            onClick={() => setIsCalendarOpen(true)}
+            onClick={handleRedirect}
             className="flex items-center gap-3 bg-white text-[#1B2845] px-10 py-4 rounded-full font-medium hover:bg-gray-100 transition-all shadow-xl hover:scale-105 active:scale-95"
           >
             Get started today
             <ArrowRight size={20} />
           </button>
         </motion.div>
-        <CalendarModal
-          isOpen={isCalendarOpen}
-          onClose={() => setIsCalendarOpen(false)}
-        />
       </div>
     </section>
   );

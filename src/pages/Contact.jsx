@@ -136,6 +136,7 @@ export default function Contact() {
               {/* Socials */}
               <div className="flex items-start gap-4 group">
                 <div className="w-12 h-12 shrink-0 rounded-full bg-emerald-50 flex items-center justify-center text-[#06644E] group-hover:bg-[#06644E] group-hover:text-white transition-colors duration-300">
+                  <a href=""></a>
                   <Globe size={20} />
                 </div>
                 <div className="space-y-3">
@@ -143,12 +144,29 @@ export default function Contact() {
                     Social Network
                   </h4>
                   <div className="flex gap-4">
-                    {[Twitter, Instagram, Linkedin].map((Icon, i) => (
-                      <Icon
+                    {[
+                      {
+                        Icon: Twitter,
+                        url: "#",
+                      },
+                      {
+                        Icon: Instagram,
+                        url: "https://www.instagram.com/prospexdigitas?igsh=NnBkYXJpYjR2aG9z&utm_source=qr",
+                      },
+                      {
+                        Icon: Linkedin,
+                        url: "https://www.linkedin.com/in/prospex-digitas-0a0b103b7",
+                      },
+                    ].map(({ Icon, url }, i) => (
+                      <a
                         key={i}
-                        size={18}
-                        className="text-gray-400 cursor-pointer hover:text-[#06644E] transition-colors"
-                      />
+                        href={url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-gray-400 hover:text-[#06644E] transition-colors"
+                      >
+                        <Icon size={18} className="cursor-pointer" />
+                      </a>
                     ))}
                   </div>
                 </div>

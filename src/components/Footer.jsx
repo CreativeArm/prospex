@@ -12,8 +12,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   // Replace this with your actual Google Calendar Booking Link
-  const bookingUrl =
-    "https://calendar.google.com/calendar/appointments/schedules/YOUR_LINK_HERE";
+  const bookingUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
 
   const handleBookingRedirect = () => {
     window.open(bookingUrl, "_blank", "noopener,noreferrer");
@@ -92,7 +91,7 @@ export default function Footer() {
                 <Instagram size={22} />
               </a>
               <a
-                href="#"
+                href="https://www.linkedin.com/in/prospex-digitas-0a0b103b7"
                 className="hover:text-white hover:-translate-y-1 transition-all"
               >
                 <Linkedin size={22} />
