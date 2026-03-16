@@ -34,7 +34,7 @@ export function ProjectCard({ project, luxuryEase }) {
         </div>
 
         {/* Viewer Area */}
-        <div className="relative aspect-[4/3] rounded-xl bg-[#F3F4F6] overflow-hidden">
+        <div className="relative aspect-4/3 rounded-xl bg-[#F3F4F6] overflow-hidden">
           {isBook ? (
             <div className="w-full h-full">
               {isOpen ? (
@@ -70,7 +70,7 @@ export function ProjectCard({ project, luxuryEase }) {
         </div>
 
         <div className="mt-6 px-2 pb-2">
-          <h3 className="text-xl font-casko text-[#1B2845] group-hover:text-[#06644E] transition-colors">
+          <h3 className="text-xl font-casko text-prospex-navy group-hover:text-prospex-emerald transition-colors">
             {project.title}
           </h3>
           <p className="text-sm text-gray-400 font-inter">{project.subText}</p>

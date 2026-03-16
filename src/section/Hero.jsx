@@ -30,7 +30,7 @@ export default function Hero() {
           className="space-y-8"
         >
           {/* Main Title with Typewriter and Casko Font */}
-          <h1 className="text-5xl lg:text-5xl font-inter font-black leading-tight tracking-tight text-[#1B2845] min-h-[120px] lg:min-h-[150px]">
+          <h1 className="text-5xl lg:text-5xl font-inter font-black leading-tight tracking-tight text-prospex-navy min-h-30 lg:min-h-37.5">
             <Typewriter
               options={{
                 strings: [

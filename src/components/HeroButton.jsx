@@ -13,7 +13,7 @@ export default function HeroButton() {
       whileHover="hover"
       whileTap={{ scale: 0.96 }}
       onClick={handleRedirect}
-      className="group flex items-center gap-4 rounded-[8px] bg-linear-to-r from-[#2D3A5F] via-[#06644E] to-[#2D3A5F] pl-6 pr-2 py-2 text-white transition-all shadow-lg hover:shadow-emerald-900/20"
+      className="group flex items-center gap-4 rounded-lg bg-linear-to-r from-[#2D3A5F] via-prospex-emerald to-[#2D3A5F] pl-6 pr-2 py-2 text-white transition-all shadow-lg hover:shadow-emerald-900/20"
     >
       <span className="text-sm font-medium tracking-wide">Schedule a Call</span>
 
@@ -25,7 +25,7 @@ export default function HeroButton() {
             hover: { x: 30, y: -30 },
           }}
           transition={{ duration: 0.3, ease: "easeInOut" }}
-          className="text-[#06644E]"
+          className="text-prospex-emerald"
         >
           <ArrowIcon />
         </motion.div>
@@ -37,7 +37,7 @@ export default function HeroButton() {
             hover: { x: 0, y: 0 },
           }}
           transition={{ duration: 0.3, ease: "easeInOut" }}
-          className="absolute text-[#06644E]"
+          className="absolute text-prospex-emerald opacity-0 group-hover:opacity-100"
         >
           <ArrowIcon />
         </motion.div>

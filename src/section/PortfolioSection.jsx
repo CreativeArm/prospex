@@ -82,7 +82,7 @@ export function PortfolioSection() {
               onClick={() => setActiveFilter(cat)}
               className={`text-[10px] font-bold uppercase tracking-[0.25em] transition-all relative pb-2 ${
                 activeFilter === cat
-                  ? "text-[#06644E]"
+                  ? "text-prospex-emerald"
                   : "text-gray-300 hover:text-gray-500"
               }`}
             >
@@ -90,7 +90,7 @@ export function PortfolioSection() {
               {activeFilter === cat && (
                 <motion.div
                   layoutId="underline"
-                  className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#06644E]"
+                  className="absolute bottom-0 left-0 right-0 h-0.5 bg-prospex-emerald"
                 />
               )}
             </button>

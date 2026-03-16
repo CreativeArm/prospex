@@ -22,7 +22,7 @@ export default function Footer() {
   return (
     <footer className="w-full">
       {/* FINAL CTA SECTION */}
-      <section className="relative h-[450px] flex items-center justify-center overflow-hidden">
+      <section className="relative h-112.5 flex items-center justify-center overflow-hidden">
         {/* Background Image with Dark Overlay */}
         <div className="absolute inset-0 z-0">
           <img
@@ -30,7 +30,7 @@ export default function Footer() {
             alt="Business meeting"
             className="w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-[#1B2845]/85 backdrop-blur-[2px]" />
+          <div className="absolute inset-0 bg-prospex-navy/85 backdrop-blur-[2px]" />
         </div>
 
         <div className="relative z-10 text-center px-6 max-w-4xl mx-auto space-y-8">
@@ -57,7 +57,7 @@ export default function Footer() {
             whileHover={{ scale: 1.05, backgroundColor: "#055340" }}
             whileTap={{ scale: 0.95 }}
             onClick={handleBookingRedirect}
-            className="bg-[#06644E] text-white px-10 py-4 rounded-full flex items-center gap-3 mx-auto mt-10 shadow-2xl shadow-emerald-900/40 transition-all font-medium font-inter"
+            className="bg-prospex-emerald text-white px-10 py-4 rounded-full flex items-center gap-3 mx-auto mt-10 shadow-2xl shadow-emerald-900/40 transition-all font-medium font-inter"
           >
             Schedule a Call
           </motion.button>
@@ -65,7 +65,7 @@ export default function Footer() {
       </section>
 
       {/* BOTTOM FOOTER */}
-      <section className="bg-[#1B2845] py-20 px-6 lg:px-12 border-t border-white/5">
+      <section className="bg-prospex-navy py-20 px-6 lg:px-12 border-t border-white/5">
         <div className="max-w-7xl mx-auto flex flex-col items-start gap-10">
           <div className="space-y-4">
             <p className="text-gray-400 text-lg font-light tracking-wide">
