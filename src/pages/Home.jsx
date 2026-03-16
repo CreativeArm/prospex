@@ -5,7 +5,6 @@ import ServicesSection from "../components/ServiceSection";
 import WhyChooseUs from "../section/Whyus";
 import Industries from "../section/Industries";
 import FAQ from "../section/FAQ";
-import AIChat from "../section/AIChat";
 import TestimonialSlider from "../components/TestimonialSection";
 
 function Home() {
@@ -20,7 +19,6 @@ function Home() {
       </div>
       <Industries />
       <FAQ />
-      <AIChat />
     </div>
   );
 }

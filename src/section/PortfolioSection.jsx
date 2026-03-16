@@ -13,6 +13,7 @@ const projects = [
     category: "Websites",
     subText: "Website Development",
     image: work1,
+    link: "https://www.simwaenergy.com",
   },
   {
     id: 2,
@@ -20,6 +21,7 @@ const projects = [
     category: "Branding",
     subText: "Brand Identity",
     image: work2,
+    link: null,
   },
   {
     id: 3,
@@ -27,6 +29,7 @@ const projects = [
     category: "Websites",
     subText: "Website Development",
     image: work3,
+    link: "https://www.ferrisrocksolidtrucking.com",
   },
   {
     id: 4,
@@ -34,20 +37,19 @@ const projects = [
     category: "Websites",
     subText: "Website Development",
     image: work4,
+    link: "https://prospexdigital.com",
   },
   {
     id: 5,
     title: "Eco-Tech Growth",
-    category: "Business Plan", // Fixed: Matches the category array now
+    category: "Business Plan",
     subText: "Investor Proposal",
     type: "book",
     image: null,
-    driveLink:
-      "https://drive.google.com/file/d/10Z23SAyOzUuho-fQElQCSudLVIgx9wBl/view",
+    link: "/book1.pdf",
   },
 ];
 
-// Fixed: Ensure these strings exactly match the "category" property in the projects objects
 const categories = ["All", "Websites", "Business Plan", "Branding", "Graphics"];
 
 export function PortfolioSection() {
@@ -61,7 +63,6 @@ export function PortfolioSection() {
   return (
     <section className="w-full py-24 bg-[#F9FAFB]">
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        {/* Header Section */}
         <div className="text-center max-w-4xl mx-auto mb-20 space-y-6">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -70,22 +71,10 @@ export function PortfolioSection() {
             transition={{ duration: 1.2, ease: luxuryEase }}
             className="text-3xl md:text-5xl font-inter text-gray-500 leading-tight font-medium"
           >
-            We are proud to work with forward thinking brands, startups, and
-            organizations across different industries.
+            We are proud to work with forward thinking brands...
           </motion.h2>
-          <motion.p
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 1, delay: 0.5 }}
-            className="text-[#06644E] font-inter text-lg font-medium"
-          >
-            Each project reflects our commitment to quality, strategy, and
-            results.
-          </motion.p>
         </div>
 
-        {/* Filter Navigation */}
         <div className="flex flex-wrap justify-center gap-x-10 gap-y-4 mb-20">
           {categories.map((cat) => (
             <button
@@ -102,16 +91,14 @@ export function PortfolioSection() {
                 <motion.div
                   layoutId="underline"
                   className="absolute bottom-0 left-0 right-0 h-[2px] bg-[#06644E]"
-                  transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
                 />
               )}
             </button>
           ))}
         </div>
 
-        {/* Grid Container */}
         <motion.div
-          layout // This enables smooth repositioning of remaining cards
+          layout
           className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-20"
         >
           <AnimatePresence mode="popLayout">
@@ -124,6 +111,7 @@ export function PortfolioSection() {
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.6, ease: luxuryEase }}
               >
+                {/* We pass the project object which now contains the 'link' */}
                 <ProjectCard project={project} luxuryEase={luxuryEase} />
               </motion.div>
             ))}

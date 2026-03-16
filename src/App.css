@@ -1,26 +1,55 @@
-/* Update the import to include Inter */
+/* 1. External Font Imports */
 @import url("https://fonts.googleapis.com/css2?family=Abariya&family=Edu+NSW+ACT+Foundation:wght@400..700&family=Inter:wght@300;400;500;600;700&family=Metamorphous&display=swap");
+
+/* 2. Tailwind Core */
 @import "tailwindcss";
 
+/* 3. Theme Configuration (v4) */
 @theme {
   --font-metamorphous: "Metamorphous", serif;
   --font-edu: "Edu NSW ACT Foundation", cursive;
   --font-abariya: "Abariya", serif;
-  
-  /* Add Inter here */
   --font-inter: "Inter", sans-serif;
+  
+  /* Registered Casko here */
+ --font-caskoluxury: "Caskoluxury", ui-sans-serif, system-ui;
+
+  /* Premium Brand Colors for Prospex */
+  --color-prospex-emerald: #06644E;
+  --color-prospex-navy: #1B2845;
 }
 
+/* 4. Local Font Files */
+@font-face {
+  font-family: 'Caskoluxury'; /* Updated Name */
+  src: url('./assets/fonts/Caskoluxury.woff2') format('woff2'),
+       url('./assets/fonts/Caskoluxury.woff') format('woff'),
+       url('./assets/fonts/Caskoluxury.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 5. Custom Utilities */
 @layer utilities {
   .bg-hero-gradient {
-   
-   
     background: radial-gradient(
       circle at top left,
-      
       #b8ccff43,
       #cafff561,
       #8dadff65
     );
   }
+   .perspective-1000 {
+    perspective: 1000px;
+  }
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+  /* Fix for react-pdf hidden text layers */
+  .react-pdf__Page__textContent, 
+  .react-pdf__Page__annotations {
+    display: none;
+  }
 }
+

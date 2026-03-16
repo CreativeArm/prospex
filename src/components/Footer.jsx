@@ -86,7 +86,7 @@ export default function Footer() {
                 <Twitter size={22} />
               </a>
               <a
-                href="#"
+                href="https://www.instagram.com/prospexdigitas?igsh=NnBkYXJpYjR2aG9z&utm_source=qr"
                 className="hover:text-white hover:-translate-y-1 transition-all"
               >
                 <Instagram size={22} />

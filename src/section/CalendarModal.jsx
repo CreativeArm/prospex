@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 export function CalendarModal({ isOpen, onClose }) {
   // Replace this with your Google Calendar Appointment link
   // To get this: Google Calendar > Settings > Appointment Schedules
-  const calendarUrl = "https://calendar.app.google/Dd5ZELrW2CLA6GS27";
+  const calendarUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
 
   return (
     <AnimatePresence>

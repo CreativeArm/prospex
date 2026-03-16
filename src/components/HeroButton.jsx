@@ -1,9 +1,7 @@
 import { motion } from "framer-motion";
 
 export default function HeroButton() {
-  // Replace this with your actual Google Calendar or Calendly link
-  const bookingUrl =
-    "https://calendar.google.com/calendar/appointments/schedules/YOUR_LINK_HERE";
+  const bookingUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
 
   const handleRedirect = () => {
     // opens in a new tab so they don't lose your website

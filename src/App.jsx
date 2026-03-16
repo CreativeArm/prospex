@@ -7,11 +7,13 @@ import Services from "./pages/Services";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import Footer from "./components/Footer";
+import AIChat from "./section/AIChat";
 
 function App() {
   return (
     <div>
       <Navbar />
+      <AIChat />
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />

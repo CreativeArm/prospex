@@ -98,7 +98,8 @@ export default function Contact() {
                   <h4 className="font-inter sm:text-xl text-gray-800 text-lg">
                     Phone no
                   </h4>
-                  <p className="text-gray-500 font-inter">+2348034230548</p>
+                  <p className="text-gray-500 font-inter">+44 7423 160351</p>
+                  <p className="text-gray-500 font-inter">+234 813 432 3396</p>
                 </div>
               </div>
 
@@ -112,8 +113,7 @@ export default function Contact() {
                     Our Location
                   </h4>
                   <p className="text-gray-500 font-inter leading-relaxed text-sm">
-                    No 11, luren street, Manchester, UK <br />
-                    No 36, church Avenue, Lagos, Nigeria
+                    16 kilmaine Avenue Manchester UK.
                   </p>
                 </div>
               </div>

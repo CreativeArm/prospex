@@ -24,11 +24,15 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto sticky top-0 z-50">
         <div className="bg-white rounded-full shadow-sm px-5 py-3 flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="shrink-0">
-            <div className="w-8 h-8 bg-gray-900 rounded-lg flex items-center justify-center">
-              <img src="/icon.png" alt="icon" />
-            </div>
-          </Link>
+          <div className="relative w-16 h-10 flex items-center">
+            <Link to="/" className="absolute left-0 top-1/2 -translate-y-1/2">
+              <img
+                src="/icon.png"
+                alt="Prospex Logo"
+                className="w-40 h-40 min-w-[160px] object-contain drop-shadow-sm"
+              />
+            </Link>
+          </div>
 
           {/* Desktop Nav */}
           <ul className="hidden md:flex items-center gap-8">
