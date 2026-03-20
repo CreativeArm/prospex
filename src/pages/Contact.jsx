@@ -3,7 +3,7 @@ import contact from "../assets/contact.jpg";
 import { useRef, useState } from "react";
 import emailjs from "@emailjs/browser";
 import {
-  Twitter,
+  Facebook,
   Instagram,
   Globe,
   Linkedin,
@@ -146,8 +146,8 @@ export default function Contact() {
                   <div className="flex gap-4">
                     {[
                       {
-                        Icon: Twitter,
-                        url: "#",
+                        Icon: Facebook,
+                        url: "https://www.facebook.com/profile.php?id=61579687572275",
                       },
                       {
                         Icon: Instagram,

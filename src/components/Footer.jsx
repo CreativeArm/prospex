@@ -5,6 +5,7 @@ import {
   Instagram,
   Linkedin,
   Calendar,
+  Facebook,
 } from "lucide-react";
 import FooterImg from "../assets/footerImg.png";
 
@@ -79,10 +80,10 @@ export default function Footer() {
           <div className="w-full flex flex-col md:flex-row justify-between items-start md:items-center gap-8 border-t border-white/10 pt-10">
             <div className="flex gap-8 text-emerald-500">
               <a
-                href="#"
+                href="https://www.facebook.com/profile.php?id=61579687572275"
                 className="hover:text-white hover:-translate-y-1 transition-all"
               >
-                <Twitter size={22} />
+                <Facebook size={22} />
               </a>
               <a
                 href="https://www.instagram.com/prospexdigitas?igsh=NnBkYXJpYjR2aG9z&utm_source=qr"
