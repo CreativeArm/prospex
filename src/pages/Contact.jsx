@@ -98,7 +98,7 @@ export default function Contact() {
                   <h4 className="font-inter sm:text-xl text-gray-800 text-lg">
                     Phone no
                   </h4>
-                  <p className="text-gray-500 font-inter">+44 7423 160351</p>
+                  <p className="text-gray-500 font-inter">+44 7423 160 351</p>
                   <p className="text-gray-500 font-inter">+234 813 432 3396</p>
                 </div>
               </div>
@@ -113,7 +113,7 @@ export default function Contact() {
                     Our Location
                   </h4>
                   <p className="text-gray-500 font-inter leading-relaxed text-sm">
-                    16 kilmaine Avenue Manchester UK.
+                    Kilmaine Avenue Manchester UK.
                   </p>
                 </div>
               </div>
@@ -128,7 +128,7 @@ export default function Contact() {
                     Email
                   </h4>
                   <p className="text-gray-500 font-inter">
-                    info@prospexdigital.com
+                    info@prospexdigitas.com
                   </p>
                 </div>
               </div>
@@ -222,9 +222,8 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={isSending}
-                className={`w-full md:w-auto px-10 py-4 rounded-md flex items-center justify-center gap-3 font-medium transition-all transform active:scale-95 shadow-xl ${
-                  status === "success" ? "bg-emerald-500" : "bg-[#06644E]"
-                } text-white disabled:opacity-50`}
+                className={`w-full md:w-auto px-10 py-4 rounded-md flex items-center justify-center gap-3 font-medium transition-all transform active:scale-95 shadow-xl ${status === "success" ? "bg-emerald-500" : "bg-[#06644E]"
+                  } text-white disabled:opacity-50`}
               >
                 {isSending
                   ? "Sending..."

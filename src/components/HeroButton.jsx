@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 
 export default function HeroButton() {
-  const bookingUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
+  const bookingUrl = "https://book.prospexdigitas.com/";
 
   const handleRedirect = () => {
     // opens in a new tab so they don't lose your website

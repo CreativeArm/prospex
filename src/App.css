@@ -22,9 +22,7 @@
 /* 4. Local Font Files */
 @font-face {
   font-family: 'Caskoluxury'; /* Updated Name */
-  src: url('./assets/fonts/Caskoluxury.woff2') format('woff2'),
-       url('./assets/fonts/Caskoluxury.woff') format('woff'),
-       url('./assets/fonts/Caskoluxury.ttf') format('truetype');
+  src: url('./assets/fonts/CaskoLuxuryDemoRegular-Wp5lE.otf') format('opentype');
   font-weight: normal;
   font-style: normal;
   font-display: swap;
@@ -52,4 +50,3 @@
     display: none;
   }
 }
-

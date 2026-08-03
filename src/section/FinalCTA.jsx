@@ -44,9 +44,11 @@ export default function FinalCTA() {
           viewport={{ once: true }}
           transition={{ duration: 1, ease: luxuryEase, delay: 0.6 }}
         >
-          <button className="bg-[#06644E] text-white px-10 py-4 rounded-full font-inter font-medium text-lg hover:bg-[#055340] transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-emerald-900/40">
-            Let's Start Your Project
-          </button>
+          <a href="https://book.prospexdigitas.com/">
+            <button className="bg-[#06644E] text-white px-10 py-4 rounded-full font-inter font-medium text-lg hover:bg-[#055340] transition-all hover:scale-105 active:scale-95 shadow-2xl shadow-emerald-900/40">
+              Let's Start Your Project
+            </button>
+          </a>
         </motion.div>
       </div>
     </section>

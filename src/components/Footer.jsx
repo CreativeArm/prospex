@@ -13,7 +13,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   // Replace this with your actual Google Calendar Booking Link
-  const bookingUrl = "https://calendar.app.google/3NmYwKoH9TJ75cDy9";
+  const bookingUrl = "https://book.prospexdigitas.com/";
 
   const handleBookingRedirect = () => {
     window.open(bookingUrl, "_blank", "noopener,noreferrer");
@@ -59,7 +59,7 @@ export default function Footer() {
             onClick={handleBookingRedirect}
             className="bg-prospex-emerald text-white px-10 py-4 rounded-full flex items-center gap-3 mx-auto mt-10 shadow-2xl shadow-emerald-900/40 transition-all font-medium font-inter"
           >
-            Schedule a Call
+            Book a Free Call
           </motion.button>
         </div>
       </section>

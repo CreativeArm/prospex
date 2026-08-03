@@ -38,7 +38,9 @@ export function AboutStory() {
             </div>
 
             <button className="bg-[#06644E] text-white px-10 py-4 rounded-[10px] flex items-center gap-3 hover:bg-[#055340] transition-all group shadow-lg hover:shadow-emerald-900/20">
-              <span className="font-inter font-medium">Work with us</span>
+              <a href="https://book.prospexdigitas.com/">
+                <span className="font-inter font-medium">Book a Free Call</span>
+              </a>
               <span className="group-hover:translate-x-2 transition-transform duration-500 ease-out">
                 →
               </span>
